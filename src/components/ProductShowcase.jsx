@@ -8,7 +8,7 @@ function ProductShowcase() {
         {
             id: 1,
             name: 'Zapato Ejecutivo Clásico',
-            price: '200.000',
+            price: '200.000$',
             description: 'Elegante zapato de cuero sintético con suela reciclada. Perfecto para reuniones y presentaciones.',
             features: ['Suela de llanta reciclada', 'Plantilla ergonómica', 'Resistente al agua'],
             color: '#2d2d2d'
@@ -16,7 +16,7 @@ function ProductShowcase() {
         {
             id: 2,
             name: 'Zapato Casual Corporativo',
-            price: '150.000',
+            price: '150.000$',
             description: 'Comodidad todo el día con estilo profesional. Ideal para uso diario en la oficina.',
             features: ['Ultra ligero', 'Transpirable', 'Diseño moderno'],
             color: '#654321'
@@ -24,7 +24,7 @@ function ProductShowcase() {
         {
             id: 3,
             name: 'Zapato Deportivo Profesional',
-            price: '220.000',
+            price: '220.000$',
             description: 'Lo mejor de ambos mundos: atlético y profesional. Para oficinas con código vestuario flexible.',
             features: ['Doble amortiguación', 'Antideslizante', 'Máxima durabilidad'],
             color: '#1a3d2a'
